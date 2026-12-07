@@ -29,7 +29,7 @@ a:hover { text-decoration: underline; }
   flex-direction: column;
   overflow: hidden;
   color: #f2f6ff;
-  background: radial-gradient(ellipse at 30% 20%, #14284d 0%, #0a1428 60%, #060d1c 100%);
+  background: radial-gradient(ellipse at 30% 20%, #2a2f36 0%, #1c2025 60%, #12151a 100%);
 }
 .hero canvas {
   position: absolute;
@@ -49,7 +49,7 @@ a:hover { text-decoration: underline; }
   padding: 20px 24px;
 }
 .nav .brand { font-weight: 700; color: #fff; }
-.nav nav a { margin-left: 20px; color: #a9b8d6; }
+.nav nav a { margin-left: 20px; color: #aeb4bd; }
 .nav nav a:hover { color: #fff; text-decoration: none; }
 
 .hero-content {
@@ -62,8 +62,8 @@ a:hover { text-decoration: underline; }
   pointer-events: none;
 }
 .hero-content a { pointer-events: auto; }
-.hero .eyebrow { color: #7fb0ff; }
-.hero .lead { color: #c3d0ea; }
+.hero .eyebrow { color: #f0a060; }
+.hero .lead { color: #c4c9d1; }
 .btn.ghost { color: #fff; border-color: rgba(255,255,255,0.35); }
 .btn.ghost:hover { border-color: #fff; }
 

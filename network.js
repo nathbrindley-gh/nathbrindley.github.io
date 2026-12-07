@@ -33,7 +33,7 @@
       for (let j = i + 1; j < nodes.length; j++) {
         const b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
         if (d < LINK) {
-          ctx.strokeStyle = `rgba(96,165,250,${(1 - d / LINK) * 0.6})`;
+          ctx.strokeStyle = `rgba(240,140,60,${(1 - d / LINK) * 0.45})`;
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
@@ -41,7 +41,7 @@
     }
     for (const n of nodes) {
       const pulse = 0.6 + 0.4 * Math.sin(t / 700 + n.p);
-      ctx.fillStyle = `rgba(147,197,253,${pulse})`;
+      ctx.fillStyle = `rgba(255,170,100,${pulse})`;
       ctx.beginPath(); ctx.arc(n.x, n.y, n.r * (0.8 + 0.4 * pulse), 0, Math.PI * 2); ctx.fill();
     }
     if (!reduce) requestAnimationFrame(frame);

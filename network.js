@@ -3,7 +3,7 @@
   const ctx = canvas.getContext("2d");
   const hero = canvas.parentElement;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const LINK = 130, MOUSE = 160;
+  const LINK = 190, MOUSE = 160;
   let w, h, dpr, nodes = [], mouse = { x: -9999, y: -9999 };
 
   function resize() {
@@ -11,7 +11,7 @@
     w = hero.clientWidth; h = hero.clientHeight;
     canvas.width = w * dpr; canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = Math.min(120, Math.round((w * h) / 12000));
+    const count = Math.min(170, Math.round((w * h) / 8000));
     nodes = Array.from({ length: count }, () => ({
       x: Math.random() * w, y: Math.random() * h,
       vx: (Math.random() - 0.5) * 0.4, vy: (Math.random() - 0.5) * 0.4,
@@ -33,7 +33,7 @@
       for (let j = i + 1; j < nodes.length; j++) {
         const b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
         if (d < LINK) {
-          ctx.strokeStyle = `rgba(96,165,250,${(1 - d / LINK) * 0.5})`;
+          ctx.strokeStyle = `rgba(96,165,250,${(1 - d / LINK) * 0.6})`;
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }

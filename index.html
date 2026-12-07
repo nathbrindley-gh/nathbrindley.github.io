@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Personal Site</title>
+  <meta name="description" content="Short description of who you are and what you do.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <canvas id="network" aria-hidden="true"></canvas>
+    <div class="nav">
+      <a class="brand" href="#top">Your Name</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Your Name</h1>
+      <p class="lead">One sentence about what you do and what you care about.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Write two or three sentences here. Who you are, what you work on, and what visitors can expect to find on this site.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of this project and why it matters.</p>
+          <a href="#">View project →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A short description of this project and why it matters.</p>
+          <a href="#">View project →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A short description of this project and why it matters.</p>
+          <a href="#">View project →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hi?</p>
+      <p>
+        <a class="btn primary" href="mailto:you@example.com">you@example.com</a>
+        <a class="btn" href="https://github.com/your-username">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/your-username">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script src="network.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
